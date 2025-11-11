@@ -1,0 +1,2 @@
+COORDINATE SYSTEM USED 
+The robotic hand functions as a cartesian coordinate system. Each servomotor corresponds to linear or angular motion along X,Y and Z directions. This allows precise finger bending and smooth, realistic sign gestures. The arudino board sends PWM( Pulse width modulation) signals to each servomotor , translating processed texts into physical finger movements.
